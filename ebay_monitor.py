@@ -14,7 +14,7 @@ EBAY_TOKEN = None   # token store
 TOKEN_EXPIRY = 0    # timestamp for expiry 
 
 POLL_INTERVAL = 20      # seconds
-SEARCH_WINDOW = 120     # seconds
+SEARCH_WINDOW = 1800     # seconds
 CACHE_EXPIRY = 1200     # seconds
 
 print("Client ID loaded:", bool(EBAY_CLIENT_ID))
