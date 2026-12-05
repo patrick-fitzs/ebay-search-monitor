@@ -74,7 +74,7 @@ def search_ebay_api():
         "limit": 50,
         "filter": (
             f"itemStartDate:[{start}],"
-            "price:[200..320],"
+            "price:[100..330],"
             "priceCurrency:GBP,"
             "buyingOptions:{FIXED_PRICE|BEST_OFFER},"
             "itemLocationCountry:GB"
