@@ -13,7 +13,7 @@ EBAY_CLIENT_SECRET = os.getenv("EBAY_CLIENT_SECRET")
 EBAY_TOKEN = None   # token store
 TOKEN_EXPIRY = 0    # timestamp for expiry 
 
-POLL_INTERVAL = 20      # seconds
+POLL_INTERVAL = 30      # seconds
 SEARCH_WINDOW = 1800     # seconds
 CACHE_EXPIRY = 3600     # seconds
 
