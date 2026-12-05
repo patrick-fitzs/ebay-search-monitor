@@ -76,7 +76,7 @@ def search_ebay_api():
             f"itemStartDate:[{start}],"
             "price:[100..330],"
             "priceCurrency:GBP,"
-            "buyingOptions:{FIXED_PRICE|BEST_OFFER},"
+            "buyingOptions:{FIXED_PRICE|BEST_OFFER|AUCTION},"
             "itemLocationCountry:GB"
         )
     }
