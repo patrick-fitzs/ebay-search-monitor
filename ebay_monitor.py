@@ -107,9 +107,16 @@ while True:
             if item_id in cache:
                 continue # loop to skip if id in cache
 
+            # Skip listings without valid price information
+            price_data = item.get("price") or {}
+
+            if "value" not in price_data or "currency" not in price_data:
+                print(f"Skipping listing without price: {item_id}")
+                continue
+
             title = item["title"]
-            price = item["price"]["value"]
-            currency = item["price"]["currency"]
+            price = price_data["value"]
+            currency = price_data["currency"]
             url = item["itemWebUrl"]
 
             message = f"Title: {title}\nPrice: {price} {currency}\nURL: {url}"
