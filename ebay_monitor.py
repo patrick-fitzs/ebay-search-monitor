@@ -93,7 +93,7 @@ cache = {}
 # iterate and pull item from search ebay function whcih holds json payload
 while True:
     try:
-        data = 1995()
+        data = search_ebay_api()
         print(f"{datetime.now():%H:%M:%S} | Found {data['total']} listings")
 
         # TODO: Add 20 minute cache
@@ -133,6 +133,7 @@ while True:
             )
 
             notify(message)
+            
 
             cache[item_id] = time.time()
 
