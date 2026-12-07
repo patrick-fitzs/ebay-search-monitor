@@ -93,7 +93,7 @@ cache = {}
 # iterate and pull item from search ebay function whcih holds json payload
 while True:
     try:
-        data = search_ebay_api()
+        data = 1995()
         print(f"{datetime.now():%H:%M:%S} | Found {data['total']} listings")
 
         # TODO: Add 20 minute cache
@@ -105,6 +105,7 @@ while True:
         for item in data.get("itemSummaries", []):
             item_id = item["itemId"]
             if item_id in cache:
+                print(f"Already notified: {item_id}")
                 continue # loop to skip if id in cache
 
             # Skip listings without valid price information
