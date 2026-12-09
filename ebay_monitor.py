@@ -112,9 +112,9 @@ while True:
     for search in SEARCHES:
         try:
             data = search_ebay_api(
-                    search=["query"], 
-                    search=["min_price"], 
-                    search=["max_price"]
+                    search["query"], 
+                    search["min_price"], 
+                    search["max_price"]
                     )
             
             print(f"{datetime.now():%H:%M:%S} | {search['query']} | Found {data['total']} listings")
