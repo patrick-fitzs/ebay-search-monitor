@@ -119,7 +119,7 @@ while True:
             
             print(f"{datetime.now():%H:%M:%S} | {search['query']} | Found {data['total']} listings")
 
-            # Add 20 minute cache
+            # Add 60 minute cache
             cache = { 
                 k: v for k, v in cache.items()
                 if time.time() - v < CACHE_EXPIRY
