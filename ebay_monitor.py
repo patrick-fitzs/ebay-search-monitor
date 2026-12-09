@@ -68,7 +68,7 @@ SEARCHES = [
     {
         "query": "PS Vita",
         "min_price": 30,
-        "max_price": 100,
+        "max_price": 200,
         "token": os.getenv("token_monitor_2")
     }
 ]
